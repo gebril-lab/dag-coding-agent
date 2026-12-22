@@ -1,0 +1,59 @@
+{
+  "user_task": "Build a REST API with a simple frontend and unit tests",
+  "execution_waves": [
+    [
+      "T1"
+    ],
+    [
+      "T2",
+      "T3"
+    ]
+  ],
+  "generated_subagents": [
+    {
+      "id": "T1",
+      "deps": [],
+      "subagent": {
+        "name": "api-worker",
+        "system_prompt": "You are a careful backend engineer specializing in clean REST APIs.",
+        "tools": [
+          "read_file",
+          "write_file",
+          "run_tests"
+        ],
+        "model": "fast-model"
+      }
+    },
+    {
+      "id": "T2",
+      "deps": [
+        "T1"
+      ],
+      "subagent": {
+        "name": "frontend-worker",
+        "system_prompt": "You are a pragmatic frontend engineer focused on responsive, accessible UI.",
+        "tools": [
+          "read_file",
+          "write_file"
+        ],
+        "model": "fast-model"
+      }
+    },
+    {
+      "id": "T3",
+      "deps": [
+        "T1"
+      ],
+      "subagent": {
+        "name": "test-worker",
+        "system_prompt": "You are a QA automation engineer who writes thorough, deterministic tests.",
+        "tools": [
+          "read_file",
+          "write_file",
+          "run_tests"
+        ],
+        "model": "fast-model"
+      }
+    }
+  ]
+}
