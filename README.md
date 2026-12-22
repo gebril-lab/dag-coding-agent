@@ -66,3 +66,8 @@ pytest -v
 1. **Design Doc**: [`docs/design.md`](docs/design.md)
 2. **Working Demo**: [`src/main.py`](src/main.py)
 3. **Execution Trace**: Generated on every run at `traces/latest_trace.json` (plus example [`traces/sample_trace.json`](traces/sample_trace.json))
+
+
+## team members
+1. maram mohab 
+2. sarah ahmed
